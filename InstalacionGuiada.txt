@@ -1,0 +1,40 @@
+Guía Instalación "MiPrimerServicio":
+
+- TXT con el puerto:
+Windows + R > %PROGRAMDATA% > mete "puerto.txt" ahí (con "5000" escrito dentro)
+
+- El archivo "servidor.log" se creará en:
+C:\ProgramData\servidor.log
+
+- Comando para que no explote:
+Abre "Powershell" como administrador y pega:
+New-EventLog -Source "MiPrimerServicio" -LogName "Application"
+
+- Generar el ".exe":
+Compilar > Compilar Solución > Se genera el ".exe" en:
+C:\Projects\MiPrimerServicio\MiPrimerServicio\bin\Debug\MiPrimerServicio.exe
+
+- Instalamos el servicio:
+CMD > Abrir como administrador > Pega (MODIFICA LA RUTA PARA TU ".EXE" ("binPath= ") el resto déjalo igual):
+
+sc create "MiPrimerServicio" ^
+binPath= "C:\Servicios\MiPrimerServicio.exe" ^
+DisplayName= "Mi Primer Servicio - Autor Fabian" ^
+start= demand
+
+- Comandos CMD:
+sc start MiPrimerServicio
+sc stop MiPrimerServicio
+sc query MiPrimerServicio
+
+- Prueba de servicio:
+telnet 127.0.0.1 5000		// Ojo, quizás tengas que activar telnet
+date
+time
+all
+close				// da error como debe ser
+
+- Chequéalo:
+Windows + R > eventvwr.msc > Registros de Windows > aplicación > ahí veras los eventos que lance el servicio "MiPrimerServicio"
+
+// Hecho

@@ -1,0 +1,8 @@
+C:\Projects\MiPrimerServicio\MiPrimerServicio\bin\Debug\MiPrimerServicio.exe.config
+C:\Projects\MiPrimerServicio\MiPrimerServicio\bin\Debug\MiPrimerServicio.exe
+C:\Projects\MiPrimerServicio\MiPrimerServicio\bin\Debug\MiPrimerServicio.pdb
+C:\Projects\MiPrimerServicio\MiPrimerServicio\obj\Debug\MiPrimerServicio.csproj.AssemblyReference.cache
+C:\Projects\MiPrimerServicio\MiPrimerServicio\obj\Debug\MiPrimerServicio.csproj.CoreCompileInputs.cache
+C:\Projects\MiPrimerServicio\MiPrimerServicio\obj\Debug\MiPrimerServicio.exe
+C:\Projects\MiPrimerServicio\MiPrimerServicio\obj\Debug\MiPrimerServicio.pdb
+C:\Projects\MiPrimerServicio\MiPrimerServicio\obj\Debug\MiPrimerServicio.exe.config
