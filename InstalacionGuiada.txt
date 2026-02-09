@@ -22,6 +22,9 @@ binPath= "C:\Servicios\MiPrimerServicio.exe" ^
 DisplayName= "Mi Primer Servicio - Autor Fabian" ^
 start= demand
 
+- Agregamos descripción:
+C:\Windows\system32>sc description MiPrimerServicio "Servidor de fecha y hora por Fabián Andrés. Permite el uso de los comandos DATE, TIME y ALL (ambos anteriores). Necesitas usar una conexión telnet: telnet 127.0.0.1 5000"
+
 - Comandos CMD:
 sc start MiPrimerServicio
 sc stop MiPrimerServicio
@@ -36,5 +39,3 @@ close				// da error como debe ser
 
 - Chequéalo:
 Windows + R > eventvwr.msc > Registros de Windows > aplicación > ahí veras los eventos que lance el servicio "MiPrimerServicio"
-
-// Hecho
